@@ -1,0 +1,17 @@
+{
+"companyName": "Kooler Team",
+"productName": "Split",
+"productVersion": "0.1",
+"dataUrl": "Split_Web.data.unityweb",
+"wasmCodeUrl": "Split_Web.wasm.code.unityweb",
+"wasmFrameworkUrl": "Split_Web.wasm.framework.unityweb",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"backgroundUrl": "Split_Web.jpg",
+"splashScreenStyle": "Dark",
+"backgroundColor": "#FFFFFF",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.2.18f1"
+}
